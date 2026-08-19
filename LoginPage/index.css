@@ -1,0 +1,46 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 150px;
+  border: 2px solid rgb(106, 106, 216);
+  width: 25%;
+  margin-left: 40%;
+  background-color: rgb(203, 237, 237);
+  border-radius: 15px;
+  border: none;
+}
+
+.input {
+  padding: 15px 20px;
+  font-size: 15px;
+  margin-top: 5px;
+  width: 70%;
+  height: 30px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 15px 5px;
+  width: 80%;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: rgb(70, 138, 227);
+  color: white;
+}
+
+.checkbox {
+  margin-right: 60px;
+}
+
+.sub-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a{
+  text-decoration: none;
+  color: rgb(135, 135, 209);
+}
