@@ -1,0 +1,33 @@
+.product-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 500px;
+  height: 500px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  margin-left: 25%;
+  margin-top: 10%;
+}
+
+.img{
+  width: 100%;
+  background-color: red;
+}
+
+.img-sec {
+  width: 300px;
+  object-fit: contain;
+  background-color: rgb(223, 251, 251);
+  padding: 20px;
+  margin: 5px;
+  border: 1px solid black;
+  border-radius: 7px;
+}
+
+.product-info {
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+}
