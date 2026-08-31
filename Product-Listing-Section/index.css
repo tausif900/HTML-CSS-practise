@@ -6,34 +6,46 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: rgb(159, 223, 201);
+  background-color: rgba(177, 173, 105, 0.694);
 }
 
 .list-container {
-  border: 1px solid black;
   margin: 20px;
 }
 
 .heading {
   text-align: center;
   text-shadow: 2px 2px 4px rgba(36, 35, 35, 0.5);
+  margin: 5px;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 500px;
+  margin-left: 450px;
+  border-radius: 5px;
+  border: none;
 }
 
 .products-card {
-  border: 1px solid black;
   padding: 20px;
   margin: 20px;
   display: flex;
   justify-content: space-around;
   flex-wrap: wrap;
+  gap: 20px;
 }
 
 .product {
-  border: 1px solid black;
+  border: none;
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  background-color: rgba(201, 200, 178, 0.694);
+  padding: 10px;
 }
 
 .img {
@@ -48,16 +60,28 @@ body {
   height: 100%;
   object-fit: contain;
   border-radius: 20%;
-  border: 1px solid black;
+  mix-blend-mode: multiply;
 }
 
 .buttons {
   width: 100%;
-  padding: 2px;
+  padding: 5px;
   display: flex;
   justify-content: space-evenly;
 }
 
 .btn {
-  padding: 10px
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.product:hover {
+  transform: scale(1.02)
 }
